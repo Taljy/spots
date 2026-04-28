@@ -1,0 +1,58 @@
+import type { Spot } from '../types'
+
+export const bikeshops: Spot[] = [
+  {
+    id: 'shop-biketech-aarau',
+    type: 'BIKE-SHOPS',
+    name: 'BikeTech Küttel Aarau',
+    coordinates: [8.0382649, 47.3965418],
+    region: 'Aargau',
+    description: '5.0 Sterne, Magura-Spezialist.',
+    lastVerified: '2026-04-28',
+  },
+  {
+    id: 'shop-emotion-aarau',
+    type: 'BIKE-SHOPS',
+    name: 'e-motion Aarau-Ost Hunzenschwil',
+    coordinates: [8.132807, 47.387116],
+    region: 'Aargau',
+    description: '',
+    lastVerified: '2026-04-28',
+  },
+  {
+    id: 'shop-veloservice-aarau',
+    type: 'BIKE-SHOPS',
+    name: 'VELO SERVICE AARAU',
+    coordinates: [8.0589358, 47.3914548],
+    region: 'Aargau',
+    description: '',
+    lastVerified: '2026-04-28',
+  },
+  {
+    id: 'shop-schmid-rohr',
+    type: 'BIKE-SHOPS',
+    name: 'Schmid Velo Sport AG Rohr',
+    coordinates: [8.0833377, 47.402729],
+    region: 'Aargau',
+    description: '',
+    lastVerified: '2026-04-28',
+  },
+  {
+    id: 'shop-strade-aarau',
+    type: 'BIKE-SHOPS',
+    name: 'Strade Argovia Aarau',
+    coordinates: [8.0431109, 47.3893389],
+    region: 'Aargau',
+    description: '',
+    lastVerified: '2026-04-28',
+  },
+  {
+    id: 'shop-bikezone-gebenstorf',
+    type: 'BIKE-SHOPS',
+    name: 'Bike Zone Gebenstorf',
+    coordinates: [8.2378093, 47.4806123],
+    region: 'Aargau',
+    description: '',
+    lastVerified: '2026-04-28',
+  },
+]
