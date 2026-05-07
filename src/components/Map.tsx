@@ -127,5 +127,9 @@ export function Map() {
     })
   }, [activeTypes])
 
-  return <div ref={mapContainer} className="absolute inset-0" />
+  return (
+    <div className="absolute inset-0">
+      <div ref={mapContainer} className="w-full h-full" />
+    </div>
+  )
 }
